@@ -65,7 +65,7 @@ Deliberate headbutting (striking at someone with the head) unless negligible is 
 
 A headlock is violent conduct. 
 
-- [Violent Conduct](https://www.youtube.com/shorts/i5yB9lPF5Ag)
+- [Violent Conduct](https://www.youtube.com/shorts/i5yB9lPF5Ag), [Violent Conduct](https://www.youtube.com/shorts/69CoLs-PzQ0), [Violent Conduct](https://www.youtube.com/shorts/KDlRGkkZOVo)
 
 The fall and roll arm hook is violent conduct. 
 
