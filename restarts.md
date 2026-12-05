@@ -140,14 +140,13 @@ There are no more delaying the restart warnings. It is a caution every time if i
 - When a player says they have the right to delay the restart, I caution them without warning [like in this video](https://youtu.be/8TvZw_QvGtg?feature=shared&t=4m33s).
 - When a player delays a restart that would of led to a promising attack, I caution them without warning.
 - If a confrontation is provoked (touching of another player to get or shield the ball), I caution the person delaying the restart without warning [Example 1](https://youtu.be/5OJfbYQtKtk?t=4061), [Example 2](https://youtu.be/5eRf_iP_zK8?feature=shared&t=567)
-- If the ball is kicked a significant distance away, excluding towards goal like when offside, I caution them without warning
-  - plays the ball towards the opponent's goal after the whistle is always a team warning. 
+- If the ball is kicked away, including towards goal like when offside or a small distance
 - When the referee sets the wall for a free kick, if a player significantly moves the ball this is considered delaying the restart. Instead of giving a warning or card, it is usually better to move the ball in a worse position from the original position.
 - If the losing team is wasting their own time, just let them do it unless excessive
-- If you change a decision ( like pointing the wrong direction for a free kick ) it is best to manage delaying the restart without warning (like kicking the ball away) and allow teams to get in position
+- If you change a decision ( like pointing the wrong direction for a free kick ) it is best to manage delaying the restart without caution (like kicking the ball away) and allow teams to get in position
 - throwing the ball excessively high is a delay of restart [Example 1](https://youtu.be/faoyy64gjOA?si=p1joKH4bhqAFQ1to&t=673)
 
-During a free kick, if a player deliberately kicks it into a defender when they are right at the ball (less than ~3 yards) or a player who is right at the ball attempts to stretch legs/jump to block free kick or a player that touches a ball that is placed for a free kick, that is a caution. 
+During a free kick, if a player kicks it (deliberately or a genuine attempt to get the ball into play) into a defender when they are right at the ball (less than ~3 yards) or a player who is right at the ball stretch legs/jump to block free kick or a player that touches a ball that is placed for a free kick, that is a caution. 
 - [Example 1](https://youtu.be/r_KhE-kRTAE?si=uqON6rkbuLzgvxvb), [Example 2](https://youtu.be/_TWtKdrsexA?si=6_wRH3kNgTWo0TDe&t=254), [Example 3](https://youtu.be/_TWtKdrsexA?si=Hh2DIQP5YMyQUXdv&t=1205)
 
 For goal kicks and throw-ins only, the referee uses the whistle then a five second countdown if a player is unfairly delaying. If the goal kick or throw-in has not been taken at the end countdown, the goal kick becomes a corner kick for the opposing team at the nearest corner area where the ball left the field of play or the throw-in is taken by the opposing team in the same position. 
