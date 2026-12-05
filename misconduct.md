@@ -239,19 +239,23 @@ The NBA has a video playlist for "overt gestures" available [here](https://video
 - gesture the wearing of spectacles
 - invading a match official's personal space or blocking their path or unnecessarily following a match official
 - unnecessarily touching a match official including to get their attention, demonstrate a foul / no foul, or interfering with showing a card /  signaling [1](https://youtu.be/sBfR_l-wrYo?feature=shared&t=969) [2](https://youtu.be/tv9SZ3ptOUk?feature=shared&t=135)
-- surrounding/crowding a match official (The referee should bother explaining anything if there are more than two people from the same team. For the assistant referees, it is a maximum of one person from the same team and the referee should come over if more than one per team. Keep moving or having play restart will have them usually go away. If they remain, caution a player. If the cautioned player remains, they will get a second caution.  If players still keep on surrounding/crowding, abandon the match.) [1](https://youtu.be/sBfR_l-wrYo?feature=shared&t=1101)
+- two people from the same team arguing to the referee at the same time (always caution the player without a caution unless egregious)
+- more than two players from the same team near the referee (keep moving or having play restart will have them usually go away)
+- more than one player from the same team near the assistant referee [1](https://youtu.be/sBfR_l-wrYo?feature=shared&t=1101)
+- failing to going away from a match official after being warned or cautioned
+- failing to immediately leave the field of play if there is a sin bin
 - imitating a match official, including their words, accents, gestures, and movements
 - a player being held back but continues disagreeing
 - Air punching towards or away a match official or any other aggressive arm gesture/motion [1](https://youtu.be/hvfV4TPBKxw?feature=shared&t=324), [2](https://youtu.be/ltfnLOybxH8?feature=shared&t=44)
 - coming a distance or running to complain, especially a goalkeeper [1](https://youtu.be/1g2DRURrbAo?t=805)
 - sarcastic or condescending clap/clapping
-  - clapping to being cautioned is not enough for a second caution for me
+  - clapping to being cautioned, unless it is done in the match officials's face, is not enough for a second caution for me
 - throwing (spiking) the ball to the ground to protest a decision [1](https://www.youtube.com/watch?v=oaRIL13l-hE)
 - excessively staring at a match official 
 - kicking/throwing the ball away or holding/blocking it to protest a decision
 - raising your hand(s) for an extended period of time (e.g 6 seconds)
 - failing to be in a the proper position for a penalty kick to protest a decision [1](https://www.youtube.com/watch?v=KAxo7z4GBpg&t=180s)
-- complaining with no shirt on or jersey number is not visible (tell them to go away immediately as you can't identify the player if it rises to dissent - caution if they remain)
+- complaining with no shirt on or jersey number is not visible
 
 If the referee decides to give a caution for dissent and wants to stop play, make sure there is no advantage. The restart would be an indirect free kick at the spot of the offense.
 
@@ -387,11 +391,9 @@ I have only seen a caution for this when players scuffing up the penalty mark or
 
 > - verbally distracts an opponent during play or at a restart
 
-Generally, I manage this with a free kick with no caution. 
-
 Here are some examples:
-- You cannot say "pass it here" or "leave it" to an opponent if you are not the teammate of the person who has the ball.
-- You cannot yell/scream for the purpose to scare the opponent when they are attempting to play the ball (e.g. goalkeeper punting the ball)
+- You cannot say "pass it here" or "leave it" to an opponent if you are not the teammate of the person who has the ball. This is a caution every time. 
+- You cannot yell/scream for the purpose to scare the opponent when they are attempting to play the ball (e.g. goalkeeper punting the ball). I manage this with a free kick with no caution.
 
 Clapping is okay as long as its not done in an opponents face.
 <!-- - You cannot clap to distract the opponent when they are attempting to play the ball (e.g. penalty kick)  I remember seeing in one of my matches the team-mates clapping as their team-mate takes the penalty kick. That was weird. -->
