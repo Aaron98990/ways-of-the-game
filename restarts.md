@@ -145,6 +145,7 @@ There are no more delaying the restart warnings. It is a caution every time if i
 - If the losing team is wasting their own time, just let them do it unless excessive
 - If you change a decision ( like pointing the wrong direction for a free kick ) it is best to manage delaying the restart without caution (like kicking the ball away) and allow teams to get in position
 - throwing the ball excessively high is a delay of restart [Example 1](https://youtu.be/faoyy64gjOA?si=p1joKH4bhqAFQ1to&t=673)
+- juggling the ball
 
 During a free kick, if a player kicks it (deliberately or a genuine attempt to get the ball into play) into a defender when they are right at the ball (less than ~3 yards) or a player who is right at the ball stretch legs/jump to block free kick or a player that touches a ball that is placed for a free kick, that is a caution. 
 - [Example 1](https://youtu.be/r_KhE-kRTAE?si=uqON6rkbuLzgvxvb), [Example 2](https://youtu.be/_TWtKdrsexA?si=6_wRH3kNgTWo0TDe&t=254), [Example 3](https://youtu.be/_TWtKdrsexA?si=Hh2DIQP5YMyQUXdv&t=1205)
