@@ -126,7 +126,7 @@ Personally, I don't allow quick free kicks in the opponent's penalty area (e.g. 
 
 ## Delaying the restart of play
 
-Time-wasting is delaying the restart of play. The referee must be aware that in close games, the winning team will try to go slower and should push the team to go faster. [21 videos of examples of delaying the restart are here.](https://www.youtube.com/playlist?list=PL4OiywE4asSeoUa31AgCWC5tauGkE4uFj). Avoid warning for delaying the restart warnings when the offense if clear as I have learned my lesson, they will keep doing it. Examples include: 
+Time-wasting is delaying the restart of play. The referee must be aware that in close games, the winning team will try to go slower and should push the team to go faster. [21 videos of examples of delaying the restart are here.](https://www.youtube.com/playlist?list=PL4OiywE4asSeoUa31AgCWC5tauGkE4uFj). Avoid warning for delaying the restart when the offense if clear as I have learned my lesson, they will keep doing it. Examples include: 
 - When a player says they have the right to delay the restart, I caution them without warning [like in this video](https://youtu.be/8TvZw_QvGtg?feature=shared&t=4m33s).
 - When a player delays a restart that would of led to a promising attack, I caution them without warning.
 - If a confrontation is provoked (touching of another player to get or shield the ball), I caution the person delaying the restart without warning [Example 1](https://youtu.be/5OJfbYQtKtk?t=4061), [Example 2](https://youtu.be/5eRf_iP_zK8?feature=shared&t=567)
@@ -144,13 +144,9 @@ Time-wasting is delaying the restart of play. The referee must be aware that in 
 
 ### Substitutions, throw-ins, goal kicks
 
-The Laws give explicit requirements for dealing with delaying the restart for substitutions, throw-ins, and goal kicks. For these restarts only, a player is cautioned only if they excessively delay the restart after the countdown. 
+The Laws give explicit requirements for dealing with delaying the restart during substitutions, throw-ins, and goal kicks. For these situations only, a player is cautioned only if they excessively delay the restart after the initial timed period. 
 
-For goal kicks and throw-ins only, the referee uses the whistle then a five second countdown if a player is unfairly delaying. If the goal kick or throw-in has not been taken at the end countdown, the goal kick becomes a corner kick for the opposing team at the nearest corner area where the ball left the field of play or the throw-in is taken by the opposing team in the same position. 
-
-> If a player is unfairly delaying the taking of a [throw-in or goal kick] for their team, the referee will whistle and signal the start of a five-second countdown. The referee will visually count down the five seconds with a raised hand, and if the [throw-in or goal kick] has not been taken by the end of the five seconds, it is awarded to the opposing team [and if it was a goal kick, it becomes a corner kick]. The offending player is cautioned only if they excessively delay the restart after the [five-second countdown]. * Law 15 and 16
-
-During a substitution, if a player being substitited takes longer than 10 seconds to leave the field of play then the substitute must wait one-minute before entering the field of play. 
+> If a player is unfairly delaying the taking of a [throw-in or goal kick] for their team, the referee will whistle and signal the start of a five-second countdown. The referee will visually count down the five seconds with a raised hand, and if the [throw-in or goal kick] has not been taken by the end of the five seconds, [a corner kick or throw-in] is awarded to the opposing team. The offending player is cautioned only if they excessively delay the restart after the [five-second countdown]. * Law 15 and 16
 
 > Except where leaving the field of play within ten seconds is not possible due to safety/security or injury, if the player being substituted has not left the field of play within the required ten seconds: 
 > - the player being substituted must still leave the field of play; they are cautioned only if they excessively delay the restart beyond the ten seconds 
@@ -158,8 +154,6 @@ During a substitution, if a player being substitited takes longer than 10 second
 > - the substitution cannot be cancelled nor a different substitute used 
 > - the substitute may enter the field of play only with the referee’s permission during the first stoppage after one minute has elapsed following the restart
 > - Law 3
-
-- [During a substitution the player takes longer than 10 seconds to leave the field. The player must still leave and the substitue cannot enter for one minute](https://www.youtube.com/watch?v=ilHTBKTW-Kg&list=PL4OiywE4asSeoUa31AgCWC5tauGkE4uFj&index=20)
 
 ## After ball is in play
 
