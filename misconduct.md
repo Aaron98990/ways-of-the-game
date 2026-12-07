@@ -153,12 +153,12 @@ Simply disagreeing with the referee or stating an opinion or fact or having a sh
 - That's the same thing as before (they are never the same)
 - saying something clearly wrong or made up (don't fall for the bait - ignore)
 - "Where's the card?" or "The referee does not give cards" or asking, not demanding for a card (the person wants the game called more tightly)
-- "Keep my players safe!" / "Protecy my players" (the person wants the game called more tightly)
+- "Keep my players safe!" / "Protect my players" (the person wants the game called more tightly)
 - "Control the game." (the person wants the game called more tightly)
 - "How can you call that when you're that far away?"
-- jumping in frustration or the universal "what?" gesture with hand(s) out, up, or on the head
+- jumping in frustration or the universal "what?" gesture with hand(s) out, up, or on the head unless excessive or prolonged
 - the person disagreeing gets the last word in / patronizing attitude
-- finger wagging or pointing to locations of missed perceived offenses
+- finger wagging or pointing to locations of missed perceived offenses (if someone commits a clear foul and fails to acknowledge it, the player needs to be watched closely. But a 50/50 call or one you know could be wrong - leave it )
 - "The other team is getting more fouls than us" / "That's the third time" / "How many more times?" / "All game"
 - "Why are you smiling. " / "You're smiling. " (I don't know if this is unique to me but I smile a lot apparently)
 - "I'm going to report you" (say name is on match report)
@@ -175,13 +175,13 @@ You should be walking when talking unless there needs to be an extended conversa
 
 Complaining =/= call is wrong. No Complaining =/= call is correct. Some players and teams are more vocal than others, especially when a team expects to win.
 
-In youth games, if the referee allows a team official on the field for an injured player, the referee should move away from the injured player and not be in the path of the team official to avoid unneeded conversation. 
+In youth games without a designated medical trainer, if the referee allows a team official on the field for an injured player, the referee should move away from the injured player and not be in the path of the team official to avoid unneeded conversation. 
 
 Inexperienced participants may take offense to some normal soccer things (contact or common foul or getting a card). Best to manage this (ideally without cards). It's like a foreigner thinking the DMV is racist when everyone else knows and has the expectation that customer service is not good there, not racism. 
 
 Any conversation before, during, or after the match with a non-neutral person like a coach or spectator should not occur in the referee locker room or within 10 yards the crew put there stuff unless on field of play. This allows one to walk away with a buffer and provides a clear signal the conversation is over. 
 
-After the match or end of half, just leave. "you are terrible" or other short one sentence phrase someone privately says behind you or while passing does not rise to dissent for me. 
+After the match or end of half, just leave. "you are terrible" or other short one sentence phrase someone privately says behind you or while passing does not rise to dissent for me after the match as main focus should be to leave.
 
 Game temperature or the accumulation of small things can lead for these to be considered dissent.
 

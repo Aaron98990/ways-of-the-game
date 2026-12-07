@@ -126,14 +126,7 @@ Personally, I don't allow quick free kicks in the opponent's penalty area (e.g. 
 
 ## Delaying the restart of play
 
-
-> Referees must caution players who excessively delay the restart of play, including as outlined in Laws 3, 15 and 16 and their protocols, or by:
-> - kicking or carrying the ball away, or provoking a confrontation by deliberately touching the ball after the referee has stopped play
-> - taking a free kick from the wrong position to force a retake
-
-Time-wasting is delaying the restart of play. The referee must be aware that in close games, the winning team will try to go slower and should push the team to go faster. [21 videos of examples of delaying the restart are here.](https://www.youtube.com/playlist?list=PL4OiywE4asSeoUa31AgCWC5tauGkE4uFj).
-
-There are no more delaying the restart warnings. It is a caution every time if it is clear. 
+Time-wasting is delaying the restart of play. The referee must be aware that in close games, the winning team will try to go slower and should push the team to go faster. [21 videos of examples of delaying the restart are here.](https://www.youtube.com/playlist?list=PL4OiywE4asSeoUa31AgCWC5tauGkE4uFj). Avoid warning for delaying the restart warnings when the offense if clear as I have learned my lesson, they will keep doing it. Examples include: 
 - When a player says they have the right to delay the restart, I caution them without warning [like in this video](https://youtu.be/8TvZw_QvGtg?feature=shared&t=4m33s).
 - When a player delays a restart that would of led to a promising attack, I caution them without warning.
 - If a confrontation is provoked (touching of another player to get or shield the ball), I caution the person delaying the restart without warning [Example 1](https://youtu.be/5OJfbYQtKtk?t=4061), [Example 2](https://youtu.be/5eRf_iP_zK8?feature=shared&t=567)
@@ -143,10 +136,15 @@ There are no more delaying the restart warnings. It is a caution every time if i
 - If you change a decision ( like pointing the wrong direction for a free kick ) it is best to manage delaying the restart without caution (like kicking the ball away) and allow teams to get in position
 - throwing the ball excessively high is a delay of restart [Example 1](https://youtu.be/faoyy64gjOA?si=p1joKH4bhqAFQ1to&t=673)
 - juggling the ball
-- During a free kick/ goal kick / corner kick, if a player kicks it (deliberately or a genuine attempt to get the ball into play) into a defender when they are right at the ball (less than ~3 yards) [Example 1](https://youtu.be/r_KhE-kRTAE?si=uqON6rkbuLzgvxvb), [Example 2](https://youtu.be/_TWtKdrsexA?si=6_wRH3kNgTWo0TDe&t=254), [Example 3](https://youtu.be/_TWtKdrsexA?si=Hh2DIQP5YMyQUXdv&t=1205), [Example 4](https://www.youtube.com/watch?v=qDdkvYZLql0&list=PL4OiywE4asSeoUa31AgCWC5tauGkE4uFj&index=4), [Example 5](https://youtu.be/VqaCkXYPsjM?feature=shared&t=4250)
-  - > An opponent who deliberately prevents a free kick being taken quickly must be cautioned for delaying the restart of play. Law 13
-- During a restart, a player who is right at the ball stretch legs/jump to block free kick
-- a player that touches a ball that is placed for a free kick or any kicking restart 
+- a player who is right at the ball stretches legs/jump to prevent a quick restart [Example](https://youtu.be/_TWtKdrsexA?si=Hh2DIQP5YMyQUXdv&t=1205)
+- a player that touches a ball (even without moving it) that is placed for any kicking restart 
+- if a player kicks it into a defender (deliberately or not) when they are right at the ball (less than ~3 yards) [Example 1](https://youtu.be/r_KhE-kRTAE?si=uqON6rkbuLzgvxvb), [Example 2](https://youtu.be/_TWtKdrsexA?si=6_wRH3kNgTWo0TDe&t=254), [Example 3](https://www.youtube.com/watch?v=qDdkvYZLql0&list=PL4OiywE4asSeoUa31AgCWC5tauGkE4uFj&index=4), [Example 4](https://youtu.be/VqaCkXYPsjM?feature=shared&t=4250)
+
+ - > An opponent who deliberately prevents a free kick being taken quickly must be cautioned for delaying the restart of play. Law 13
+
+### Substitutions, throw-ins, goal kicks
+
+The Laws give explicit requirements for dealing with delaying the restart for substitutions, throw-ins, and goal kicks. For these restarts only, a player is cautioned only if they excessively delay the restart after the countdown. 
 
 For goal kicks and throw-ins only, the referee uses the whistle then a five second countdown if a player is unfairly delaying. If the goal kick or throw-in has not been taken at the end countdown, the goal kick becomes a corner kick for the opposing team at the nearest corner area where the ball left the field of play or the throw-in is taken by the opposing team in the same position. 
 
