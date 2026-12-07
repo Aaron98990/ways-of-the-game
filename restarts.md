@@ -140,7 +140,7 @@ Time-wasting is delaying the restart of play. The referee must be aware that in 
 - a player that touches a ball (even without moving it) that is placed for any kicking restart 
 - if a player kicks it into a defender (deliberately or not) when they are right at the ball (less than ~3 yards) [Example 1](https://youtu.be/r_KhE-kRTAE?si=uqON6rkbuLzgvxvb), [Example 2](https://youtu.be/_TWtKdrsexA?si=6_wRH3kNgTWo0TDe&t=254), [Example 3](https://www.youtube.com/watch?v=qDdkvYZLql0&list=PL4OiywE4asSeoUa31AgCWC5tauGkE4uFj&index=4), [Example 4](https://youtu.be/VqaCkXYPsjM?feature=shared&t=4250)
 
- - > An opponent who deliberately prevents a free kick being taken quickly must be cautioned for delaying the restart of play. Law 13
+> An opponent who deliberately prevents a free kick being taken quickly must be cautioned for delaying the restart of play. Law 13
 
 ### Substitutions, throw-ins, goal kicks
 
