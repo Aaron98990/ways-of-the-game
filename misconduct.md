@@ -167,7 +167,7 @@ Simply disagreeing with the referee or stating an opinion or fact or having a sh
 
 Players give information on how they want the game called. Take it in sometimes. 
 
-If you respond publically (usually not needed even for statements disguised as questions), wait 1-2 seconds/pause before responding, keep your response extremely brief (1-3 words) or use gestures only. No need to respond again (including with clever comebacks) or be sucked into an argument/lecture. Just walk away and restart play/leave. Do not say "I think" or "I thought" as it conveys uncertainity, say "I have" or "I called" or use no filler. Match officials should say less than more as the more they say, the more they will be misheard, misunderstood/misinterpreted, or contradict themselves or another match official. Also, participants are more emotional and exhausted than logical.
+If you respond publicly (usually not needed even for statements disguised as questions), wait 1-2 seconds/pause before responding, keep your response extremely brief (1-3 words) or use gestures only. No need to respond again (including with clever comebacks) or be sucked into an argument/lecture. Just walk away and restart play/leave. Do not say "I think" or "I thought" as it conveys uncertainty, say "I have" or "I called" or use no filler. Match officials should say less than more as the more they say, the more they will be misheard, misunderstood/misinterpreted, or contradict themselves or another match official. Also, participants are more emotional and exhausted than logical.
 
 An assistant referee should keep their eyes on the field of play when talking to someone in the technical area. 
 
@@ -197,7 +197,7 @@ Different match officials handle dissent/disagreement differently, but here's a 
   - players can't complain about every single call, especially trivial or obvious ones
   - players farther away have less leniency to complain, especially the goalkeeper
   - failing to move on after an explanation or being warned to
-  - complaining publically for more than three sentences (the point has already been made)
+  - complaining publicly for more than three sentences (the point has already been made)
   - threatening to lose their cool, if x happens
   - continuing to dissent after being cautioned (it's fine for them to have the last word)
   - Repeating questions or statements ("Why?" x4, "What did I do?" x4) [1](https://youtu.be/pXahsxNFuZw?feature=shared&t=336)
@@ -212,19 +212,17 @@ Different match officials handle dissent/disagreement differently, but here's a 
   - "Put a red (opposing team) jersey on" / "It's 12 vs 11" / "We don’t get those type of fouls" / "Hometown ref"
   - “Whose side are you on?” / “You hate us", "You hate Africans”  / "How much did they pay you?"
   - "Whose reffing the game, you or the spectators?"
-- For a match official who has done past games with a team or person, referencing past games is not appropirate while disagreeing with a decision
-  - "You do this everytime" / "You are screwing us like you did last time"
+- For a match official who has done past games with a team or person, referencing past games is not appropriate while disagreeing with a decision
+  - "You do this every time" / "You are screwing us like you did last time"
 - Excessive complaining after changing a decision or "overruling" the assistant referee
   - "You don't know what you're doing?" [1](https://youtu.be/pXahsxNFuZw?feature=shared&t=336)[2](https://youtu.be/faoyy64gjOA?si=uKtvT9Yi7_sr0Hzj&t=375)
 
-93% of interpersonal communication is not what is being said. In person-to-person communication:
-- Words convey 7% of the message
+93% of interpersonal communication is not what is being said:
+- Words convey 7% of the message (<a href="Bad%20Language%20Mapping.pdf" target=”_blank”>Bad Language Mapping</a>)
 - Intonation, pitch and pace of speech convey 38%
 - Vibes, body movements, gestures, facial expressions convey 55% .
-
-<a href="Bad%20Language%20Mapping.pdf" target=”_blank”>Bad Language Mapping</a>
  
-For any remark above: think if it was public or private and how it's delivered. If private and towards you or its delivery is weak, you may just go with a verbal warning or ignore completely, if you deem appropiate. If public and its delivery is condescending/demanding, you can't let your self be undermined as everyone will treat you with less respect so a caution is required.
+For any remark above: think if it was public or private and how it's delivered. If private and towards you or its delivery is weak, you may just go with a verbal warning or ignore completely, if you deem appropriate. If public and its delivery is condescending/demanding, you can't let your self be undermined as everyone will treat you with less respect so a caution is required.
 
 If the referee decides to give a caution for dissent and wants to stop play, make sure there is no advantage. The restart would be an indirect free kick at the spot of the offense.
 
@@ -443,11 +441,10 @@ This section applies to a player, substitute or substituted player.
 
 > - using offensive, insulting or abusive language and/or action(s)
 
-- aggressive actions or avoidable non-negligible contact a match offical while dissenting that does not rise to violent conduct is abusive action. I reccommend a caution for unnessarirly touching a match official including to get their attention, demonstrate a foul / no foul, or interfering with showing a card / signaling but it always the referee's decision on what is correct and context matters in all cases.
+- aggressive actions or avoidable non-negligible contact a match official while dissenting that does not rise to violent conduct is abusive action. I reccommend a caution for unnessarirly touching a match official including to get their attention, demonstrate a foul / no foul, or interfering with showing a card / signaling but it always the referee's decision on what is correct and context matters in all cases.
   - [Abusive action](https://youtu.be/CsXRRa6KUSQ?t=21), [Abusive action](https://youtu.be/qNn8WXteIIw?feature=shared&t=511)
-- taking a match offical's equipment
-- mobbing a match official - if three or more players are dissenting at the same time and at close distance to a match offical (mobbing) or if three or more player are surrounding the referee after a warning or a caution - send one of them off 
-  - [Writeup](/mobbing)
+- taking a match official's equipment
+- mobbing a match official - if three or more players are arguing from the same team at the same time and at close distance to a match official (mobbing) [Writeup](/mobbing)
 - an abusive gesture made without touching another person (e.g. chasing after someone, middle finger, banging a fist into an open palm, gun gesture at someone, deliberately revealing genitals or other private areas, [bras d'honneur](https://en.m.wikipedia.org/wiki/Bras_d%27honneur))
 - Grabbing an someone's shirt and pulling them to your face
   - [Abusive action.](https://youtu.be/2ybxt6CusMc?feature=shared&t=1130)
@@ -461,23 +458,19 @@ This section applies to a player, substitute or substituted player.
 > - using offensive, insulting or abusive language and/or action(s)
 
 - Threatening/wishing violence or injury to another person or damage or loss of property
-  - "I'll fuck you up" / "I'll drop you"
-- Inappropiately bringing up one's family or one's role in a family
-- An insult based on race, gender, sexual orientaion, national origin, religion or sex (discrimination)
+  - "I'll fuck you up" / "I'll drop you" / Let's go
+- Inappropriately bringing up one's family or one's role in a family
+- An insult based on race, gender, sexual orientation, national origin, religion or sex (discrimination)
 - Insulting the referee or any other person
-  - "You are *" / "Are you *?" - "You are terrible/incopetent/the worst/twat/idiot/stupid/cheater/corrupt/bitch/pussy."
+  - "You are *" / "Are you *?" - "You are terrible/incompetent/the worst/twat/idiot/stupid/cheater/corrupt/bitch/pussy."
   - "* you" - "Fuck you"
 
-
-93% of interpersonal communication is not what is being said. Scientific analysis has determined that in person-to-person communication:
-- Words convey 7% of the message
+93% of interpersonal communication is not what is being said:
+- Words convey 7% of the message (<a href="Bad%20Language%20Mapping.pdf" target=”_blank”>Bad Language Mapping</a>)
 - Intonation, pitch and pace of speech convey 38%
-- Vibes, body movements, gestures, facial expressions convey 55% .
-
-<a href="Bad%20Language%20Mapping.pdf" target=”_blank”>Bad Language Mapping</a>
+- Vibes, body movements, gestures, facial expressions convey 55%
  
-For any remark above: think if it was public or private and how it's delivered. If private and towards you or its delivery is weak, you may just go with dissent (caution), if you deem appropiate. If public and its delivery is condescending/demanding, you can't let your self be undermined as everyone will treat you with less respect so a send-off is required.
-
+For any remark above: think if it was public or private and how it's delivered. If private and towards you or its delivery is weak, you may just go with dissent (caution), if you deem appropriate. If public and its delivery is condescending/demanding, you can't let your self be undermined as everyone will treat you with less respect so a send-off is required.
 
 ### **Second caution**
 
