@@ -458,7 +458,7 @@ This section applies to a player, substitute or substituted player.
 > - using offensive, insulting or abusive language and/or action(s)
 
 - Threatening/wishing violence or injury to another person or damage or loss of property
-  - "I'll fuck you up" / "I'll drop you" / Let's go
+  - "I'll fuck you up" / "I'll drop you" / Let's go / meet me "in the parking lot" or "after the game"
 - Inappropriately bringing up one's family or one's role in a family
 - An insult based on race, gender, sexual orientation, national origin, religion or sex (discrimination)
 - Insulting the referee or any other person
